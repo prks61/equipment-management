@@ -1,3 +1,6 @@
+
+<img width="902" height="340" alt="Screenshot 2026-03-02 075206" src="https://github.com/user-attachments/assets/a506f66d-62e6-4c8b-9aee-81913c1d0cbd" />
+
 # Equipment Management System
 
 A full-stack web application to manage equipment and their maintenance lifecycle. Built with React + shadcn/ui on the frontend and Spring Boot + PostgreSQL on the backend.
